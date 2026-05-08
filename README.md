@@ -3,7 +3,7 @@
 A React application built with Vite that fetches and displays random user profiles using FreeAPI randomusers endpoint. It features a responsive layout, modern design, pagination, and skeleton loading states.
 
 ## Live Demo
-[https://projects.ashish.pro/users](https://projects.ashish.pro/users)
+[projects.ashish.pro/users](https://projects.ashish.pro/users)
 
 ## Tech Stack
 
